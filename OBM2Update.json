@@ -3,7 +3,7 @@
   "Available": true,
   "Message": "M2 Pro 4.2.0 is available.",
   "DownloadUrl": "https://github.com/ObM2/ObM2Pro/releases/latest",
-  "Sha256": "5A2C2F2E19CF2688FDD6479CA8A4351DDA92D15C3B02179A4A2CDB5D60B25F28",
+  "Sha256": "FA5DE58BC524063FECC5B0080CE7DDE40D2060682355CEA4E374CE134749C4C4",
   "ReleaseNotes": [
     { "Note": "See the GitHub release for the full changelog." }
   ],
